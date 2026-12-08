@@ -16,7 +16,11 @@
 		1D8DA365306FB6B600242E0E /* Connectivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D8DA356306FB6B600242E0E /* Connectivity.swift */; };
 		1D8DA366306FB6B600242E0E /* DetailViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D8DA357306FB6B600242E0E /* DetailViews.swift */; };
 		1D8DA36E306FBC0A00242E0E /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D8DA36D306FBC0A00242E0E /* OnboardingView.swift */; };
-		1D8DA370306FBCB700242E0E /* DashboardMeViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D8DA36F306FBCB700242E0E /* DashboardMeViews.swift */; };
+		AA0000000000000000000012 /* DashboardModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000011 /* DashboardModel.swift */; };
+		AA0000000000000000000014 /* DashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000013 /* DashboardViewModel.swift */; };
+		AA0000000000000000000016 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000015 /* DashboardView.swift */; };
+		AA0000000000000000000018 /* MeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000017 /* MeView.swift */; };
+		AA000000000000000000001A /* UserProfileLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000019 /* UserProfileLoader.swift */; };
 		1D8DA372306FBD9E00242E0E /* SharedViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D8DA371306FBD9E00242E0E /* SharedViews.swift */; };
 		1D8DA374306FBF2C00242E0E /* Media.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1D8DA373306FBF2C00242E0E /* Media.xcassets */; };
 		1DA401623070034300AD9F3F /* TonalApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DA401613070034300AD9F3F /* TonalApp.swift */; };
@@ -34,7 +38,11 @@
 		1D8DA35B306FB6B600242E0E /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
 		1D8DA35D306FB6B600242E0E /* ScrobbleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScrobbleView.swift; sourceTree = "<group>"; };
 		1D8DA36D306FBC0A00242E0E /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
-		1D8DA36F306FBCB700242E0E /* DashboardMeViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardMeViews.swift; sourceTree = "<group>"; };
+		AA0000000000000000000011 /* DashboardModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardModel.swift; sourceTree = "<group>"; };
+		AA0000000000000000000013 /* DashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardViewModel.swift; sourceTree = "<group>"; };
+		AA0000000000000000000015 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000017 /* MeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000019 /* UserProfileLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserProfileLoader.swift; sourceTree = "<group>"; };
 		1D8DA371306FBD9E00242E0E /* SharedViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedViews.swift; sourceTree = "<group>"; };
 		1D8DA373306FBF2C00242E0E /* Media.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Media.xcassets; sourceTree = "<group>"; };
 		1DA401603070032900AD9F3F /* Tonal-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Tonal-Bridging-Header.h"; sourceTree = "<group>"; };
@@ -69,7 +77,11 @@
 				AA0000000000000000000025 /* Secrets.example.swift */,
 				1D8DA35D306FB6B600242E0E /* ScrobbleView.swift */,
 				1D8DA36D306FBC0A00242E0E /* OnboardingView.swift */,
-				1D8DA36F306FBCB700242E0E /* DashboardMeViews.swift */,
+				AA0000000000000000000011 /* DashboardModel.swift */,
+				AA0000000000000000000013 /* DashboardViewModel.swift */,
+				AA0000000000000000000015 /* DashboardView.swift */,
+				AA0000000000000000000017 /* MeView.swift */,
+				AA0000000000000000000019 /* UserProfileLoader.swift */,
 				1D8DA371306FBD9E00242E0E /* SharedViews.swift */,
 				000000000000000000000020 /* Products */,
 			);
@@ -160,7 +172,11 @@
 				1D8DA365306FB6B600242E0E /* Connectivity.swift in Sources */,
 				1D8DA366306FB6B600242E0E /* DetailViews.swift in Sources */,
 				1D8DA372306FBD9E00242E0E /* SharedViews.swift in Sources */,
-				1D8DA370306FBCB700242E0E /* DashboardMeViews.swift in Sources */,
+				AA0000000000000000000012 /* DashboardModel.swift in Sources */,
+				AA0000000000000000000014 /* DashboardViewModel.swift in Sources */,
+				AA0000000000000000000016 /* DashboardView.swift in Sources */,
+				AA0000000000000000000018 /* MeView.swift in Sources */,
+				AA000000000000000000001A /* UserProfileLoader.swift in Sources */,
 				AA0000000000000000000002 /* Secrets.swift in Sources */,
 			);
 		};
