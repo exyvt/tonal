@@ -63,28 +63,60 @@
 		000000000000000000000001 = {
 			isa = PBXGroup;
 			children = (
+				AA0000000000000000000021 /* App */,
+				AA0000000000000000000022 /* Models */,
+				AA0000000000000000000023 /* Services */,
+				AA0000000000000000000024 /* Views */,
 				1D8DA373306FBF2C00242E0E /* Media.xcassets */,
 				1D2464B4306FD643005ADD5C /* AppIcon.icon */,
+				1DA401603070032900AD9F3F /* Tonal-Bridging-Header.h */,
+				000000000000000000000020 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000021 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				1DA401613070034300AD9F3F /* TonalApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000022 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				1D8DA35B306FB6B600242E0E /* Models.swift */,
+				AA0000000000000000000011 /* DashboardModel.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000023 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				1D8DA35A306FB6B600242E0E /* LastFMService.swift */,
 				1D8DA356306FB6B600242E0E /* Connectivity.swift */,
+				AA0000000000000000000001 /* Secrets.swift */,
+				AA0000000000000000000025 /* Secrets.example.swift */,
+				AA0000000000000000000019 /* UserProfileLoader.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000024 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000015 /* DashboardView.swift */,
+				AA0000000000000000000013 /* DashboardViewModel.swift */,
 				1D8DA357306FB6B600242E0E /* DetailViews.swift */,
 				1D8DA358306FB6B600242E0E /* DiscoverSearchViews.swift */,
 				1D8DA359306FB6B600242E0E /* HistoryView.swift */,
-				1DA401603070032900AD9F3F /* Tonal-Bridging-Header.h */,
-				1D8DA35A306FB6B600242E0E /* LastFMService.swift */,
-				1DA401613070034300AD9F3F /* TonalApp.swift */,
-				1D8DA35B306FB6B600242E0E /* Models.swift */,
-				AA0000000000000000000001 /* Secrets.swift */,
-				AA0000000000000000000025 /* Secrets.example.swift */,
-				1D8DA35D306FB6B600242E0E /* ScrobbleView.swift */,
-				1D8DA36D306FBC0A00242E0E /* OnboardingView.swift */,
-				AA0000000000000000000011 /* DashboardModel.swift */,
-				AA0000000000000000000013 /* DashboardViewModel.swift */,
-				AA0000000000000000000015 /* DashboardView.swift */,
 				AA0000000000000000000017 /* MeView.swift */,
-				AA0000000000000000000019 /* UserProfileLoader.swift */,
+				1D8DA36D306FBC0A00242E0E /* OnboardingView.swift */,
+				1D8DA35D306FB6B600242E0E /* ScrobbleView.swift */,
 				1D8DA371306FBD9E00242E0E /* SharedViews.swift */,
-				000000000000000000000020 /* Products */,
 			);
+			path = Views;
 			sourceTree = "<group>";
 		};
 		000000000000000000000020 /* Products */ = {
