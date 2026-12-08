@@ -2,8 +2,8 @@ import Foundation
 import SwiftUI
 
 enum Config {
-    static let apiKey = "APIKEY"
-    static let apiSecret = "APISECRET"
+    static let apiKey = Secrets.apiKey
+    static let apiSecret = Secrets.apiSecret
     static let defaultUsername = ""
 }
 

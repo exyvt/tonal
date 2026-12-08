@@ -20,6 +20,7 @@
 		1D8DA372306FBD9E00242E0E /* SharedViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D8DA371306FBD9E00242E0E /* SharedViews.swift */; };
 		1D8DA374306FBF2C00242E0E /* Media.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1D8DA373306FBF2C00242E0E /* Media.xcassets */; };
 		1DA401623070034300AD9F3F /* TonalApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DA401613070034300AD9F3F /* TonalApp.swift */; };
+		AA0000000000000000000002 /* Secrets.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000001 /* Secrets.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -38,6 +39,8 @@
 		1D8DA373306FBF2C00242E0E /* Media.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Media.xcassets; sourceTree = "<group>"; };
 		1DA401603070032900AD9F3F /* Tonal-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Tonal-Bridging-Header.h"; sourceTree = "<group>"; };
 		1DA401613070034300AD9F3F /* TonalApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TonalApp.swift; sourceTree = "<group>"; };
+		AA0000000000000000000001 /* Secrets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Secrets.swift; sourceTree = "<group>"; };
+		AA0000000000000000000025 /* Secrets.example.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Secrets.example.swift"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -62,6 +65,8 @@
 				1D8DA35A306FB6B600242E0E /* LastFMService.swift */,
 				1DA401613070034300AD9F3F /* TonalApp.swift */,
 				1D8DA35B306FB6B600242E0E /* Models.swift */,
+				AA0000000000000000000001 /* Secrets.swift */,
+				AA0000000000000000000025 /* Secrets.example.swift */,
 				1D8DA35D306FB6B600242E0E /* ScrobbleView.swift */,
 				1D8DA36D306FBC0A00242E0E /* OnboardingView.swift */,
 				1D8DA36F306FBCB700242E0E /* DashboardMeViews.swift */,
@@ -156,6 +161,7 @@
 				1D8DA366306FB6B600242E0E /* DetailViews.swift in Sources */,
 				1D8DA372306FBD9E00242E0E /* SharedViews.swift in Sources */,
 				1D8DA370306FBCB700242E0E /* DashboardMeViews.swift in Sources */,
+				AA0000000000000000000002 /* Secrets.swift in Sources */,
 			);
 		};
 /* End PBXSourcesBuildPhase section */
